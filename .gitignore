@@ -1,0 +1,21 @@
+# CMG 文件
+*.sr3
+*.out
+*.lck
+*.nw.lck
+
+# 输出图片
+*.png
+
+# 数据CSV（可从SR3重新生成）
+*_Data.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
